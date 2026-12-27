@@ -13,4 +13,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/mdnavedhere-dev/Leetcode/tree/master/3894-traffic-signal-color) |
+## Array
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/mdnavedhere-dev/Leetcode/tree/master/0088-merge-sorted-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/mdnavedhere-dev/Leetcode/tree/master/0088-merge-sorted-array) |
+## Sorting
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/mdnavedhere-dev/Leetcode/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
