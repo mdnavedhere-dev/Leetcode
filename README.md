@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/mdnavedhere-dev/Leetcode/tree/master/0048-rotate-image) |
 | [3894-traffic-signal-color](https://github.com/mdnavedhere-dev/Leetcode/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/mdnavedhere-dev/Leetcode/tree/master/0048-rotate-image) |
 | [0088-merge-sorted-array](https://github.com/mdnavedhere-dev/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/mdnavedhere-dev/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## Two Pointers
@@ -28,4 +30,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/mdnavedhere-dev/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/mdnavedhere-dev/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/mdnavedhere-dev/Leetcode/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
