@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mdnavedhere-dev/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0048-rotate-image](https://github.com/mdnavedhere-dev/Leetcode/tree/master/0048-rotate-image) |
 | [0088-merge-sorted-array](https://github.com/mdnavedhere-dev/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/mdnavedhere-dev/Leetcode/tree/master/0217-contains-duplicate) |
 | [0867-transpose-matrix](https://github.com/mdnavedhere-dev/Leetcode/tree/master/0867-transpose-matrix) |
 | [0977-squares-of-a-sorted-array](https://github.com/mdnavedhere-dev/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## Two Pointers
@@ -33,10 +34,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/mdnavedhere-dev/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/mdnavedhere-dev/Leetcode/tree/master/0217-contains-duplicate) |
 | [0977-squares-of-a-sorted-array](https://github.com/mdnavedhere-dev/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## Matrix
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/mdnavedhere-dev/Leetcode/tree/master/0048-rotate-image) |
 | [0867-transpose-matrix](https://github.com/mdnavedhere-dev/Leetcode/tree/master/0867-transpose-matrix) |
+## Hash Table
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/mdnavedhere-dev/Leetcode/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
